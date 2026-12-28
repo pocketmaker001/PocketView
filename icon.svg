@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="PocketView">
+  <defs>
+    <clipPath id="lensClip">
+      <circle cx="256" cy="264" r="112" />
+    </clipPath>
+    <clipPath id="outerCard">
+      <rect x="28" y="28" width="456" height="456" rx="108" />
+    </clipPath>
+  </defs>
+
+  <!-- Soft neutral rounded square base -->
+  <rect width="512" height="512" rx="120" fill="#E8EEF6" />
+  <rect x="28" y="28" width="456" height="456" rx="100" fill="#F7F9FC" />
+
+  <!-- Crossed Pencil (top-left to bottom-right) -->
+  <g transform="rotate(-45 256 264)">
+    <!-- Pencil ferrule / eraser -->
+    <rect x="228" y="420" width="56" height="44" rx="22" fill="#5D92E6" />
+    <!-- Pencil body outer -->
+    <rect x="228" y="136" width="56" height="292" fill="#0F4DB5" />
+    <!-- Center tonal stripe -->
+    <rect x="246" y="136" width="20" height="292" fill="#2B6DD4" />
+    <!-- Deep edge shade -->
+    <rect x="272" y="136" width="12" height="292" fill="#07317A" />
+    <!-- Pencil wood cone -->
+    <polygon points="228,136 284,136 256,66" fill="#5D92E6" />
+    <!-- Pencil graphite tip -->
+    <polygon points="246,91 266,91 256,66" fill="#07317A" />
+  </g>
+
+  <!-- Crossed Paintbrush (bottom-left to top-right) -->
+  <g transform="rotate(45 256 264)">
+    <!-- Handle -->
+    <rect x="228" y="168" width="56" height="294" rx="28" fill="#5D92E6" />
+    <!-- Dark ferrule band -->
+    <rect x="228" y="388" width="56" height="22" fill="#052157" />
+    <!-- Metal collar -->
+    <rect x="234" y="132" width="44" height="42" rx="6" fill="#5D92E6" />
+    <rect x="240" y="140" width="8" height="24" rx="4" fill="#F7F9FC" />
+    <!-- Brush bristle tear-drop -->
+    <path d="M256 54 C288 86 292 126 256 144 C220 126 224 86 256 54 Z" fill="#0F4DB5" />
+    <path d="M256 54 C288 86 292 126 256 144 C272 118 270 90 256 54 Z" fill="#052157" />
+    <path d="M244 82 C238 96 239 112 246 122" fill="none" stroke="#F7F9FC" stroke-width="6" stroke-linecap="round" />
+  </g>
+
+  <!-- Layered Magnifying Lens (no handle, crisp tonal glass) -->
+  <circle cx="256" cy="264" r="118" fill="#F7F9FC" fill-opacity="0.3" />
+  <circle cx="256" cy="264" r="114" fill="#8FB8F2" fill-opacity="0.44" />
+  <!-- Magnified tonal overlap inside lens -->
+  <g clip-path="url(#lensClip)">
+    <g transform="rotate(-45 256 264)">
+      <rect x="226" y="128" width="60" height="272" fill="#0F4DB5" fill-opacity="0.92" />
+      <rect x="245" y="128" width="22" height="272" fill="#2B6DD4" fill-opacity="0.92" />
+      <rect x="272" y="128" width="14" height="272" fill="#052157" fill-opacity="0.95" />
+    </g>
+    <g transform="rotate(45 256 264)">
+      <rect x="226" y="128" width="60" height="272" fill="#5D92E6" fill-opacity="0.94" />
+      <path d="M226 128 L256 128 L256 400 L226 400 Z" fill="#78A7EE" fill-opacity="0.5" />
+    </g>
+    <!-- Soft lens sweep reflection -->
+    <path d="M138 228 A130 130 0 0 1 322 152 L348 188 A130 130 0 0 0 162 290 Z" fill="#FFFFFF" fill-opacity="0.28" />
+    <!-- Crisp inner highlight arc -->
+    <path d="M174 260 A82 82 0 0 1 236 184" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" />
+    <circle cx="262" cy="180" r="6.5" fill="#FFFFFF" />
+  </g>
+  <!-- Outer cobalt ring -->
+  <circle cx="256" cy="264" r="114" fill="none" stroke="#0B42A3" stroke-width="16" />
+  <circle cx="256" cy="264" r="122" fill="none" stroke="#052157" stroke-width="2" stroke-opacity="0.25" />
+</svg>

@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — PocketView (Windows &amp; Android)</title>
+    <meta
+      name="description"
+      content="Privacy Policy for PocketView by Pocket Maker covering both the Windows (Microsoft Store) and Android (Google Play Store) apps."
+    />
+    <link rel="icon" type="image/png" href="./pocketview-logo.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="./index.html">
+          <img src="./pocketview-logo.png" alt="PocketView icon" />
+          <span>PocketView</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="./index.html">Overview</a>
+          <a href="./privacy.html" aria-current="page">Privacy Policy</a>
+          <a href="./support.html">Support</a>
+          <a href="./terms.html">Terms</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <article class="doc">
+        <h1>Privacy Policy for PocketView</h1>
+        <p style="margin-top:0;color:var(--muted);">
+          Applies to both <strong>PocketView for Windows</strong> (Microsoft Store) and
+          <strong>PocketView for Android</strong> (Google Play Store).
+        </p>
+
+        <div class="meta-box">
+          <strong>Effective Date:</strong> December 28, 2026<br />
+          <strong>Publisher / Developer:</strong> Pocket Maker<br />
+          <strong>Contact Email:</strong>
+          <a href="mailto:pocketmaker001@gmail.com">pocketmaker001@gmail.com</a><br />
+          <strong>Microsoft Store ID:</strong> <code>9P46WMNDCX19</code>
+          (<code>PocketMaker.PocketView</code>)
+        </div>
+
+        <div class="callout">
+          <strong>Short version:</strong> PocketView processes all PDFs, photos, annotations,
+          and signatures <strong>100% locally on your device</strong>. We do not collect,
+          transmit, sell, or share any personal data, telemetry, analytics, or document contents.
+        </div>
+
+        <h2>1. Data Collection &amp; Sharing Summary</h2>
+        <table class="summary-table">
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Collected?</th>
+              <th>Shared with Third Parties?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Personal information (name, email, account, contacts)</td>
+              <td>No</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>Documents, PDFs, photos, markup, or signatures</td>
+              <td>No (stays on device)</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>Location data</td>
+              <td>No</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>Analytics, telemetry, or crash diagnostics</td>
+              <td>No</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>Advertising IDs or third-party ad SDKs</td>
+              <td>No</td>
+              <td>No</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          PocketView does not operate cloud servers, does not require user accounts or sign-in,
+          and works completely offline.
+        </p>
+
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>
+          To provide core app features, PocketView stores the following information
+          <strong>only inside your device's local app storage</strong> (never uploaded):
+        </p>
+        <ul>
+          <li>
+            <strong>Saved Signatures:</strong> Signatures you choose to draw or type and save
+            locally for reuse.
+          </li>
+          <li>
+            <strong>Recent Files Metadata:</strong> File names, sizes, types, and timestamps
+            (plus optional local file handles where supported by the operating system) so you
+            can reopen recent documents.
+          </li>
+          <li>
+            <strong>Unsaved / Crash Recovery Snapshots:</strong> Temporary local copies of open
+            documents so you can recover unsaved edits after an unexpected close.
+          </li>
+          <li>
+            <strong>App Preferences:</strong> Theme preference (light, dark, or system) and
+            toolbar/glass clarity setting.
+          </li>
+        </ul>
+
+        <h2>3. Platform Permissions &amp; File Access</h2>
+
+        <h3>Windows (Microsoft Store / Desktop)</h3>
+        <ul>
+          <li>
+            <strong><code>runFullTrust</code> capability:</strong> Used solely because
+            PocketView is a native Tauri v2 + Rust desktop executable that hosts Microsoft Edge
+            WebView2 and shows native Windows Open, Save, and Print dialogs.
+          </li>
+          <li>
+            <strong>User-selected files &amp; folders:</strong> PocketView accesses only files
+            you explicitly open, drop into the window, or associate with the app (and sibling
+            images in the same folder when you open a photo from File Explorer so you can step
+            through your gallery).
+          </li>
+        </ul>
+
+        <h3>Android (Google Play Store)</h3>
+        <ul>
+          <li>
+            <strong>User-selected files (Storage Access Framework / Intents):</strong> When you
+            pick a file, use <em>Open with</em>, or share a PDF/image to PocketView, the app
+            reads only the specific file you selected and caches a temporary local copy inside
+            its private cache directory (automatically cleaned up).
+          </li>
+          <li>
+            <strong>Saving &amp; Exporting (MediaStore):</strong> When you explicitly save or
+            export a file, PocketView writes it to <code>Downloads/PocketView</code> or to the
+            destination folder you choose using the system file picker.
+          </li>
+          <li>
+            <strong>Printing &amp; Sharing:</strong> When you tap Print or Share, PocketView
+            hands the file you chose directly to Android's native <code>PrintManager</code> or
+            system Share sheet.
+          </li>
+          <li>
+            <strong>Temporary on-device PDF decryption:</strong> Permission-restricted PDFs
+            that can be viewed without a password are unlocked locally on your device using an
+            embedded PDF library so editing, printing, and exporting work offline.
+          </li>
+        </ul>
+
+        <h2>4. Third-Party Services &amp; Offline Assets</h2>
+        <ul>
+          <li>
+            <strong>Fonts:</strong> All display, serif, monospace, and handwriting fonts are
+            bundled directly inside both the Windows and Android app packages. PocketView makes
+            zero external font or CDN requests.
+          </li>
+          <li>
+            <strong>Operating System WebView Runtime:</strong> On Windows, PocketView uses the
+            system Microsoft Edge WebView2 runtime; on Android, it uses the system Android
+            WebView. Those platform components are governed by the
+            <a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Microsoft Privacy Statement</a>
+            and
+            <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>,
+            respectively.
+          </li>
+          <li>
+            <strong>No third-party trackers:</strong> PocketView contains no advertising SDKs,
+            analytics libraries, or remote tracking scripts.
+          </li>
+        </ul>
+
+        <h2>5. Data Retention &amp; Deletion</h2>
+        <p>
+          Because Pocket Maker stores no data on any server, there is no remote account or
+          cloud data to request deletion for. You control all local app data directly:
+        </p>
+        <ul>
+          <li>
+            <strong>In-app:</strong> Clear saved signatures or recent files inside PocketView.
+          </li>
+          <li>
+            <strong>Windows:</strong> Uninstall PocketView, or reset its data under
+            <strong>Windows Settings → Apps → Installed apps → PocketView → Advanced options → Reset</strong>.
+          </li>
+          <li>
+            <strong>Android:</strong> Uninstall PocketView, or clear app storage under
+            <strong>Android Settings → Apps → PocketView → Storage &amp; cache → Clear storage</strong>.
+          </li>
+        </ul>
+
+        <h2>6. Children's Privacy</h2>
+        <p>
+          PocketView does not collect personal information from anyone, including children
+          under the age of 13 (or the equivalent minimum age in your jurisdiction).
+        </p>
+
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>
+          If PocketView's privacy practices ever change in a future release, this page will be
+          updated with a new effective date before the updated app version is published.
+        </p>
+
+        <h2>8. Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy, please contact
+          <strong>Pocket Maker</strong> at
+          <a href="mailto:pocketmaker001@gmail.com">pocketmaker001@gmail.com</a>.
+        </p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>&copy; 2026 Pocket Maker. All rights reserved.</span>
+        <div class="footer-links">
+          <a href="./index.html">Overview</a>
+          <a href="./support.html">Support</a>
+          <a href="./terms.html">Terms</a>
+          <a href="mailto:pocketmaker001@gmail.com">pocketmaker001@gmail.com</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
